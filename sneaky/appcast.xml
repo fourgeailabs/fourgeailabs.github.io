@@ -3,6 +3,12 @@
 <channel>
 <title>Sneaky</title>
 <item>
+<title>Sneaky 0.1.7</title>
+<sparkle:version>0.1.7</sparkle:version>
+<description>Combat update, made on Eric's rulings of 30 November 2026. The Super Ninja Lion now always faces the enemy he is fighting. A new Kick attack joins the Quick Paw Punch and hits for less. Landing punches and kicks earns Sneaky Points, shown on the SNEAKY GUN meter, and at 30 points the gun comes up in his front paws, aimed at the enemy: firing it spends all the points and the gun lowers. The old gun cooldown is gone, and gun damage earns no points. Every fighter now heals for a quarter of the damage it deals, up to its own full health. Controls: left click punch, right click kick, left and right click together for the gun; keyboard J punch, H kick, L gun, K block; controller X punch, B kick, X and B together or Y for the gun, LB block, A jump.</description>
+<enclosure url="https://github.com/fourgeailabs/fourgeailabs.github.io/releases/download/v0.1.7/Sneaky-macOS.zip" length="59266502" sparkle:edSignature="ViYC7Nx+Mffwr27hAITp8T2ED/cSoujzRrqn3qPvO4JrdyV7lUhBrJ0UNCm21mfQmxCx2ASv8SMkYKjm5wtTebZLvRN7/JSvcASV6eaEenqgFRIATs6gpnhejTCXNq7lNY9EoG9OJJNMwS2FK475H5aVgXvaH/+6CPMPm53LsmDBJYIL87HPSpRFGwPzCRglWtOlPNaYc4wexPB0bdC4l7RzK9SPzmVnpOl+ao5f1pk3ecYhmL0KKCc/d6QrDUdSMbUycJsIcIERQWnBQfwmeBTx80u8Zs1YK8AbFWJX9IBBkAHlXAjIO2SOR5vk1IgqL3N5ie9FSGCUfkF1ehU7kg==" />
+</item>
+<item>
 <title>Sneaky 0.1.6</title>
 <sparkle:version>0.1.6</sparkle:version>
 <description>Performance fix release. The game no longer hitches on every shot or hit: the hit flash no longer forces a shader recompile on the hit frame, and damage numbers now come from a prebuilt pool instead of being created fresh on every hit. Duel flow, damage, health and balance are unchanged from 0.1.5.</description>
