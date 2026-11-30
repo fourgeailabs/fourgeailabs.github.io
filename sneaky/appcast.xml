@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+<channel>
+<title>Sneaky</title>
+<item>
+<title>Sneaky 0.1.6</title>
+<sparkle:version>0.1.6</sparkle:version>
+<description>Performance fix release. The game no longer hitches on every shot or hit: the hit flash no longer forces a shader recompile on the hit frame, and damage numbers now come from a prebuilt pool instead of being created fresh on every hit. Duel flow, damage, health and balance are unchanged from 0.1.5.</description>
+<enclosure url="https://github.com/fourgeailabs/fourgeailabs.github.io/releases/download/v0.1.6/Sneaky-macOS.zip" length="59258804" sparkle:edSignature="ocpSh75IrUm6ih7iXL/gYVfrCsJqXsq8jicYI7Pn0qlVCLbv6dCDe/ZJ8cWZHTWT/I0bZF6lDnB+4TU4EBKDm9vBiv9l08KJLs3Lf7xLly7rj5jnTYR449RmJeCQip7f0rIUiYrsiAfzThawVw/FR0HmteCmyMSo3XecrCjzoLBxUXUUGOuuujalRYZCS17EQVwyaqO+9I+xuxd9O3YnpJIkElT+HQ43tLxjzgKWVVE2ooFoOr/Ayw27KlQ5jQqDLuqj5naJWMI3w6f76EzgCNgiTsDkw2yD08WHVBCuona7+OfJ1HMM4b0kRViaw9bsQO5hNxLl9Pl9IOCa8hhRtQ==" />
+</item>
+<item>
+<title>Sneaky 0.1.5</title>
+<sparkle:version>0.1.5</sparkle:version>
+<description>Correction release, made on Eric's ruling after 0.1.4: health bars now show only for the two fighters in the fight, the Super Ninja Lion and the enemy he is facing. Waiting enemies have no bar at all, a beaten enemy's bar disappears the moment it falls, and the next enemy's bar appears at full health when it walks in. Everything else is 0.1.4 unchanged: one enemy at a time, Panda then Goat then Sheep, the Lion's health carrying over between duels with no heal.</description>
+<enclosure url="https://github.com/fourgeailabs/fourgeailabs.github.io/releases/download/v0.1.5/Sneaky-macOS.zip" length="59256724" sparkle:edSignature="iYcnEiIYEn/igTyPrzRKCRre4C5NpP+KbdEcl8I1hlCnQBM5AYn9VLe4Y+u1XfOAuWl5iCh9fyQCiyq5EGgVNB4rd/mHDJBDaePilfGGKOa+felq1M3wrRDZoCQlb8UMGO+rxKfPNPnXC1hYQRw6NLPu06CNDEkklE7hoF8nwT/nkyiq1DMqahtFlkNPKdSdQuCBxPXVsGR/a7iD2SHtzagwFTr/xZLPWE2sS4QQ0U9Yw4ZzX+I3NTxPMn9aMGvVeu50WGiVV/9PuOOvXUkCodSChntlkZi0z5bmpBzTeo/QXNWkOxklnOwsQzR0EYrT/Xshtau3ZkZLcGyotdFZew==" />
+</item>
+<item>
+<title>Sneaky 0.1.4</title>
+<sparkle:version>0.1.4</sparkle:version>
+<description>Design change release, made after playtesting: the Lion now fights one enemy at a time instead of all three at once. The Panda duels first, then the Goat, then the Sheep. When an enemy falls, the next one is announced by name and walks in from the right side of the arena. The Lion's health carries over between duels with no heal, and all four health bars stay at the top: the current opponent's bar is bright, waiting opponents are dimmed, and beaten opponents show empty.</description>
+<enclosure url="https://github.com/fourgeailabs/fourgeailabs.github.io/releases/download/v0.1.4/Sneaky-macOS.zip" length="59257446" sparkle:edSignature="YPgaKxlXfE54Ls738yYOmFeDSK0goMo/j/tQCmM93UNkdRyUdeKyzlTmE2iq/ldv9umSa0G2fOSJOGMUeRl8iYmICJqoPuH+zaCj+h6milHd/YZe4KniQ/blg+NYXOiptU79sAO3pnOUHw9fzGITwOKxAccXJRe/V2AXmXgmgxwljaSfBCvawbFcwoqB/mOiy0Ifyj3p4F+aSAdEK8MpCrRuvPQao6WUIsly2zHw7wbBApGl1QWeepER6z6qog/UM8mF2EMQ8ay2bnSSWWitpiRQ5SCdJRBXJmMbSJQVKWLAsffODiWxtmgH+crwzjKto7tNLJdOvWFnZJHEapGrgg==" />
+</item>
+<item>
+<title>Sneaky 0.1.3</title>
+<sparkle:version>0.1.3</sparkle:version>
+<description>Visual polish release. The Arctic ground is now sculpted snow with ice patches and real relief instead of a flat slab. The Goat has two proper curved horns, and all four fighters have shaped, higher detail models. Glow at High quality no longer blooms the whole snowfield, while bright highlights still glow. Menus, Settings and the pause screen are fully navigable by keyboard and controller focus, and display settings were verified end to end.</description>
+<enclosure url="https://github.com/fourgeailabs/fourgeailabs.github.io/releases/download/v0.1.3/Sneaky-macOS.zip" length="59186500" sparkle:edSignature="h8j7jiJy3BAQ5aSocuhLIaRjBgihRuDf2nGulxYamrvxpM2nFg9rWUHgCd0stEwiZsikNhzrnKbz0FdSBjOVyKWsm969gCLzY8pOtZdV1y+3BBBvP5zb+XnXmq4ZjJ+RhxPBpgdWuxaYsUwhW51yGkGlhQOENRAKIiwxU92sluQVx01gjKF5qhK82KA1MK7J4jB3N8CbwYf5wLD1D5lRD2LhC632WV51YoK/7crvcdOylUqtaICVW98Ksi+U9eK7rGIXcH8W4YAFDbdFiTWUn2aTSCx0hs+4xLTErViUiY/jUioTtWpexxMnKPxId6smNN4yxqYflnzdKHEnTw1f/g==" />
+</item>
+<item>
+<title>Sneaky 0.1.2</title>
+<sparkle:version>0.1.2</sparkle:version>
+<description>Bug fix release. Health bars now show true health all the way to zero (0.1.1 bars stopped at about 40 percent). All three enemies now engage the Lion together, as designed, instead of one at a time. Sneaky gains a real app icon and a built in updater: it checks at launch and asks before installing, and Settings can check for updates or go back a version.</description>
+<enclosure url="https://github.com/fourgeailabs/fourgeailabs.github.io/releases/download/v0.1.2/Sneaky-macOS.zip" length="59172948" sparkle:edSignature="GntCWYooRLsfrDBrXoFKSAFa/zmMQkHdzeTZscgutCbVcMKbcJQvly0OfEshXz+vfs5TJ7oCtl6iojVw03OP5qjyj456J9Hn7OHycaYCbTcl3pSQ1EZp0s/+U9GAMeVwxKCoBwnBRCkZE7LrE95E2HhNRY1/+cHccdW1KccqjqElfQl1vs7cwi8ItX5hcOi9p/HLUGWpviIaClw9WhOufCu1txKgu7DjHc1dYrk+BJDcblXlDXbyvta7ZYe9YpeaMCeHdn6STCkzXHDNevXArF9ZHt7T4iCgBdfDBLQWCsc/cgc86y3Y+4X7rf371BIQHHRgFEv/CXd0Uf/2dsi9ig==" />
+</item>
+</channel>
+</rss>

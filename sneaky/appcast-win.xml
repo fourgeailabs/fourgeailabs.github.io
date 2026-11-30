@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+<channel>
+<title>Sneaky</title>
+<item>
+<title>Sneaky 0.1.6</title>
+<sparkle:version>0.1.6</sparkle:version>
+<description>Performance fix release. The game no longer hitches on every shot or hit: the hit flash no longer forces a shader recompile on the hit frame, and damage numbers now come from a prebuilt pool instead of being created fresh on every hit. Duel flow, damage, health and balance are unchanged from 0.1.5.</description>
+<enclosure url="https://github.com/fourgeailabs/fourgeailabs.github.io/releases/download/v0.1.6/Sneaky-Windows.zip" length="34934091" sparkle:edSignature="HQi3G7OYeVwpo1QN5dOOV3s5oK6YncD3hpK4z8DM8ZZNErHyN5TX98VrWXAuB8PBa/21utDbhWWIRjpjkmaRCJ1mgGjTe5kP7Wrn4np1G6HgxUBw84dPldtpscwav4Kj05VQ5qBvJbm1DwApup1jTk90aReyPRMZRlrjHK/Z/LwrBlbpCr8xAH8QC41pECovIcKW6USrY4Mus3cpaUC3R7xioysoQNnUIqqUq4iFRTJTla1T9f2f/pn2/LQ2YF3UgyBNMztrWcbzCaPZVvGBbIg2oMfWLy+iAgyUkaihl9aryPrugWuMbRN1M/d/UR0InnDbb3bym+xIq28Q+u4TdA==" />
+</item>
+<item>
+<title>Sneaky 0.1.5</title>
+<sparkle:version>0.1.5</sparkle:version>
+<description>Correction release, made on Eric's ruling after 0.1.4: health bars now show only for the two fighters in the fight, the Super Ninja Lion and the enemy he is facing. Waiting enemies have no bar at all, a beaten enemy's bar disappears the moment it falls, and the next enemy's bar appears at full health when it walks in. Everything else is 0.1.4 unchanged: one enemy at a time, Panda then Goat then Sheep, the Lion's health carrying over between duels with no heal.</description>
+<enclosure url="https://github.com/fourgeailabs/fourgeailabs.github.io/releases/download/v0.1.5/Sneaky-Windows.zip" length="34932017" sparkle:edSignature="J2HctUMV2MTmkt48CyjLq8ghEgMAb2XHdBCJ8rR+UDEA4zBh/a60JusWTPUpKxBjkL0ghhDEiPzn9Umuzupk1/dKiBI3+iwLUR5tYqHiUvpxvch8Fg9CZUzOPQszlOEiZAB5hVgma6fn57nLq8o80LIlKRLOf0Sw6GYP+wFVqAlJ+JJjmqmhNHJhzySFG8QniyTePoIchJQ+97shFbs9Vvz0WmnRRAki1AS/ZiDnJOT28IgXZP32dJ0x3vqPdiHU1EjDd0G6+GbhDoz+pvgcTSn6EJMBgqXFN7WnS7n1x1bo11A89FM65Sjz7BOc2Fc1DEshM0k7RyIzh2WXok/+YQ==" />
+</item>
+<item>
+<title>Sneaky 0.1.4</title>
+<sparkle:version>0.1.4</sparkle:version>
+<description>Design change release, made after playtesting: the Lion now fights one enemy at a time instead of all three at once. The Panda duels first, then the Goat, then the Sheep. When an enemy falls, the next one is announced by name and walks in from the right side of the arena. The Lion's health carries over between duels with no heal, and all four health bars stay at the top: the current opponent's bar is bright, waiting opponents are dimmed, and beaten opponents show empty.</description>
+<enclosure url="https://github.com/fourgeailabs/fourgeailabs.github.io/releases/download/v0.1.4/Sneaky-Windows.zip" length="34932732" sparkle:edSignature="UNhhhk72IJuu+zdTcOuL/zhyohyyiVez0JEiiJK0mH1sEXm0qU+PLfW1q0a4KOFeYQfPimfXbDTI8U5HJLJlxr5Z1Fu6DabNzqneTjKx1GfUWYVQAHJRi/kJXU6X5uuLiSaV5F5tGgoXkvkznM/ESXFrXswog8S+PY254bQuWIDBt3oH+w1Vj2lhXx1c+mfdXXDxTNdNDJJIO3Sa7URWGd4toJmUVMNXXDuS4NjUmlXsMJRovf5xbD/MzVdH4079rlGpnT3944TF3oycxvxdnYsGzO/F+39mtKqYPh2lQJC7HljrkmdU7vrxD2RE2N3AuebRP/nd1D4Jy1+qIEKyag==" />
+</item>
+<item>
+<title>Sneaky 0.1.3</title>
+<sparkle:version>0.1.3</sparkle:version>
+<description>Visual polish release. The Arctic ground is now sculpted snow with ice patches and real relief instead of a flat slab. The Goat has two proper curved horns, and all four fighters have shaped, higher detail models. Glow at High quality no longer blooms the whole snowfield, while bright highlights still glow. Menus, Settings and the pause screen are fully navigable by keyboard and controller focus, and display settings were verified end to end.</description>
+<enclosure url="https://github.com/fourgeailabs/fourgeailabs.github.io/releases/download/v0.1.3/Sneaky-Windows.zip" length="34862357" sparkle:edSignature="QIm9qo58NcD7V+w8/E/F8PbgWrtWFAYWXXgp7e+A7tJshPkvhd0CEDQLgV73vdkEWNGGvXXEl5kvq7U8uzb0rdEr3XaDSLGi+ap09ANN1e5jih0Hf6QzqJyiWcpff4iyK0H1f/OOuECL+nF0SiB2Rk2nxmTBwyhbwF8NZpa5r0W8ccBowDICoYnWHf1geWGAqf6daLCOOhF4DoaCz560J1RfF+3kwLKkd00jJDG2irPdus6o/ufgDNSjZvuyh33dcMcvxnYTWEiBVplC4WrUuW3U0w3PG2uDEw6zJIVrtwS1U7+mGKg/7Rj3onkyS30z8o4UU/ilg0zr+n+8Z0yIHQ==" />
+</item>
+<item>
+<title>Sneaky 0.1.2</title>
+<sparkle:version>0.1.2</sparkle:version>
+<description>Bug fix release. Health bars now show true health all the way to zero (0.1.1 bars stopped at about 40 percent). All three enemies now engage the Lion together, as designed, instead of one at a time. Sneaky gains a real app icon and a built in updater: it checks at launch and asks before installing, and Settings can check for updates or go back a version.</description>
+<enclosure url="https://github.com/fourgeailabs/fourgeailabs.github.io/releases/download/v0.1.2/Sneaky-Windows.zip" length="34848190" sparkle:edSignature="R1Cs8PrkmlGsaMdmgtdNx/95Grhqzed+jqp+1Y4jyzdc7MngfXqnXCpdBg5Qgd9kCAXn64jvqmr1hP/dpVqwczaSOMVcfL2Djftu9BRJdlpt1GJcpoaRLXcHA6ivdjWiMB7xQJqtZGXp+KFKWtF804XZaoumc/6OYCsexO2JmTdIgrpA1Kcw7S/0HevRFJJN9770IVwkRPuXqLq/JRsVt0FJ3iZMY+v9esgLog09RkGNnozwvS0Cjwaf6ZKgAubD/Cl6pbCSvK3xjAiungaDmHamlENhlDZwnfIz+MEmfhb5fP/JuiOpjHamS4a9RyomB/s9avUEePhSp9cIfuUKjQ==" />
+</item>
+</channel>
+</rss>
